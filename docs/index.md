@@ -1,9 +1,9 @@
 ---
 created: 2026-01-06 14:12:15
 hide:
-    - footer
+  - footer
 title: 欢迎
-updated: 2026-01-24 15:57:28
+updated: 2026-11-27 19:44:00
 weight: 999999999
 ---
 

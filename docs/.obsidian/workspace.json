@@ -11,10 +11,24 @@
             "id": "50d24814f801fd07",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "index.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "index"
             }
           }
         ]
@@ -205,13 +219,29 @@
       "nav-weight:Nav Weight: click to disable": false
     }
   },
-  "active": "794fc37695b7a070",
+  "active": "50d24814f801fd07",
   "lastOpenFiles": [
+    "思想理念/25岁到55岁：如何规划人生最重要的三个十年.md",
+    "思想理念/【干货】阿里前CEO卫哲警告：搞不懂85后，就搞不定电商.md",
+    "思想理念/《年轻》这篇短文影响了很多人.md",
+    "index.md",
+    "创业企业/17家中国初创公司的失败史.md",
+    "创业企业/【融资术语】创业融资常用术语解释.md",
+    "创业企业/【创业邦年会】周鸿祎：颠覆就是简单化、感性力、微观力.md",
+    "创业企业/“全能营销创始人”的崛起.md",
+    "精选短文/有些人他们活着，已经死了，可有些人死了，他们却活着。.md",
+    "精选短文/无论你的月收入多少，记得分成6份.md",
+    "精选短文/开公司须知.md",
+    "精选短文/国际玩笑.md",
+    "精选短文/成功金句.md",
+    "效率时间/不要让办公室成为你的效率杀手.md",
+    "效率时间/【经验谈】1天=48小时？！.md",
+    "效率时间/【高效】提高工作效率三法.md",
+    "效率时间/【高效】只要知道这8个真相就可使你更有效率.md",
     "旧站文章/异想天开/青年节感想.md",
     "旧站文章/异想天开/assets/青年节感想/ruffle_web_bg.QDRSAAAZ.wasm",
     "旧站文章/异想天开/assets/青年节感想/ruffle_web-wasm_mvp_bg.UMWKJ7EM.wasm",
     "旧站文章/异想天开/assets/青年节感想/ruffle.js",
-    "index.md",
     "旧站文章/异想天开/母亲节感想.md",
     "旧站文章/异想天开/assets/青年节感想/5-4-Movement.swf",
     "旧站文章/异想天开/assets/青年节感想",
@@ -237,21 +267,6 @@
     "旧站文章/技术参考/边距和补白的盒子问题.md",
     "旧站文章/技术参考/assets/边距和补白的盒子问题/file-61a8aa16-65e0-4c4d-ab28-92fed95a87d3.png",
     "旧站文章/技术参考/ul和ol的默认样式.md",
-    "旧站文章/技术参考/ul和ol的默认样式（续）.md",
-    "旧站文章/技术参考/初次学习XML.md",
-    "软件硬件/4个给网站添加暗黑模式的简单方法.md",
-    "旧站文章/技术参考/XML语法.md",
-    "旧站文章/技术参考/XHTML的故事.md",
-    "旧站文章/技术参考/HTML4标签的默认样式列表.md",
-    "旧站文章/技术参考/认识SEO.md",
-    "旧站文章/建站路程/Google的4月1号人肉搜索.md",
-    "旧站文章/建站路程/Google历史上的4月1日玩笑.md",
-    "旧站文章/建站路程/Google寻人搜索.md",
-    "旧站文章/建站路程/究竟我的虚拟主机上有几个网站.md",
-    "旧站文章/建站路程/说说要写什么.md",
-    "旧站文章/建站路程/Google2008年的4月1日玩笑.md",
-    "旧站文章/建站路程/Google的4月1号愚人节（续）.md",
-    "旧站文章/软件兵器/奥博文件管理员-文件管理好帮手.md",
     "未命名.canvas"
   ]
 }
