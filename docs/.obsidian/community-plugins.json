@@ -2,10 +2,11 @@
   "obsidian-linter",
   "editing-toolbar",
   "novel-word-count",
-  "file-cleaner-redux",
   "broken-links",
   "prettier",
-  "force-bold-quotes",
   "nav-weight",
-  "import-attachments-plus"
+  "clear-unused-assets",
+  "remove-empty-folders",
+  "import-attachments-plus",
+  "force-bold-quotes"
 ]

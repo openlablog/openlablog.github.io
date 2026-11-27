@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "fae838bc1b085aa5",
+        "id": "ad92baa9dc8f0ba9",
         "type": "tabs",
         "children": [
           {
-            "id": "31f717bcb1331da2",
+            "id": "ccd59d3fb8f3e4ec",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -76,7 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 390.5
+    "width": 406.5
   },
   "right": {
     "id": "c4e513cec1adc294",
@@ -92,6 +92,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "旧站文章/简单节日/中国母乳喂养日.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -147,7 +148,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "精选短文/国际玩笑.md",
+                "file": "旧站文章/简单节日/中国母乳喂养日.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -166,7 +167,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "file-46.8789.jpg",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -175,7 +175,7 @@
             }
           },
           {
-            "id": "1e3b0b613637d302",
+            "id": "f8690ce8d771c892",
             "type": "leaf",
             "state": {
               "type": "broken-links-view",
@@ -199,60 +199,60 @@
       "canvas:新建白板": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "file-cleaner-redux:Clean files": false,
       "broken-links:View broken links": false,
       "force-bold-quotes:修复格式渲染": false,
+      "clear-unused-assets:清理未被引用的附件": false,
       "nav-weight:Nav Weight: click to disable": false
     }
   },
-  "active": "794fc37695b7a070",
+  "active": "ccd59d3fb8f3e4ec",
   "lastOpenFiles": [
-    "精选短文/慈不带兵，义不养财.md",
-    "精选短文/人生最珍贵的六样东西.md",
-    "精选短文/营销就是.md",
-    "精选短文/有些人他们活着，已经死了，可有些人死了，他们却活着。.md",
-    "精选短文/欲望与能力的差距越小，人越快乐，内心越安稳。.md",
-    "精选短文/招兵vs招生.md",
-    "index.md",
-    "效率时间/发布产品时少点仓促，多点耐心.md",
-    "效率时间/10 個真的可以被具體執行的時間管理技巧.md",
-    "效率时间/【高效】只要知道这8个真相就可使你更有效率.md",
-    "效率时间/【高效】提高工作效率三法.md",
-    "精选短文/assets/人生最珍贵的六样东西/file-cc814d97-4d94-4dfa-9eb1-840a151c1e42.png",
-    "精选短文/成功金句.md",
-    "精选短文/assets/人生最珍贵的六样东西",
-    "精选短文/assets",
-    "精选短文/国际玩笑.md",
-    "Plugin data/obsidian-custom-attachment-location/original-attachment-names-v1/devices/37a66165-cfa7-4b92-8680-bf43f957a191/have.md",
-    "Plugin data/obsidian-custom-attachment-location/original-attachment-names-v1/devices/37a66165-cfa7-4b92-8680-bf43f957a191",
-    "Plugin data/obsidian-custom-attachment-location/original-attachment-names-v1/devices",
-    "Plugin data/obsidian-custom-attachment-location/original-attachment-names-v1",
-    "Plugin data/obsidian-custom-attachment-location",
-    "Plugin data",
-    "媒体营销/6招让文章在网上爆红的方法.md",
-    "精选短文/assets/成功金句/file-abcf7575-ea64-4bc7-94eb-d94089792e1a.md",
-    "精选短文/assets/成功金句/file-2739ae24-a3ac-4178-b08c-93cdb440fbbd.docx",
-    "媒体营销/assets/6招让文章在网上爆红的方法/file-26.4619.jpeg",
-    "精选短文/assets/成功金句/file-763718ba-b380-41be-a6b5-327b2ee8bfff.png",
-    "精选短文/assets/成功金句",
-    "软件硬件/Apache重定向.htaccess无域名通用配置：HTTP跳转HTTPS、HTTPS跳转HTTP、跳转WWW，不跳WWW.md",
-    "软件硬件/Byet 系列免费主机的网站如何删除链接中的?i=1，优化API 请求、SEO和GEO.md",
-    "软件硬件/assets/Smarty PHP模板引擎压缩HTML/file-109.4941.jpg",
-    "软件硬件/assets/Byet 系列免费主机的网站如何删除链接中的-i=1，优化API 请求、SEO和GEO/file-62.8477.jpg",
-    "精选短文/assets/国际玩笑/file-2d1b71507437a58862b7763192177c79.png",
-    "精选短文/assets/国际玩笑/file-1e4af81dfd14f777d1c40f0f17f2ec16.png",
-    "assets/国际玩笑",
-    "精选短文/华人首富李嘉诚说.md",
-    "assets/华人首富李嘉诚说/img-1e4af81dfd14f777d1c40f0f17f2ec16.png",
-    "assets/国际玩笑/img-1e4af81dfd14f777d1c40f0f17f2ec16.png",
-    "assets/成功金句/img-1e4af81dfd14f777d1c40f0f17f2ec16.png",
-    "媒体营销/【2013版最新广告信任度排名】.md",
-    "精选短文/需求链.md",
-    "媒体营销/2014年民营医院网络营销如何突破.md",
-    "媒体营销/30个被过度使用的数字营销术语.md",
-    "精选短文/没有难做的生意了.md",
-    "效率时间/【效率-战胜拖延】番茄工作法  简单易行的时间管理方法.md",
-    "Plugin data/obsidian-custom-attachment-location/original-attachment-names-v1/devices/37a66165-cfa7-4b92-8680-bf43f957a191/log-472.md",
+    "旧站文章/技术参考/background-color 的妙用.md",
+    "旧站文章/技术参考/CSS之Gray滤镜.md",
+    "旧站文章/技术参考/assets/CSS之Gray滤镜/file-6986cac1-c96b-4196-8cf8-71014352648c.png",
+    "旧站文章/技术参考/assets/CSS之Gray滤镜",
+    "旧站文章/技术参考/溢出之overflow.md",
+    "旧站文章/技术参考/assets/溢出之overflow/file-783e2c55-d533-47a6-aed4-c0872bd2c2c7.png",
+    "旧站文章/技术参考/assets/溢出之overflow/file-88462659-1dd9-476f-b75a-4d87df198d71.png",
+    "旧站文章/技术参考/assets/溢出之overflow",
+    "旧站文章/技术参考/文档流-定位.md",
+    "旧站文章/技术参考/边距和补白的计算.md",
+    "旧站文章/技术参考/assets/边距和补白的计算/file-80095030-97e8-415c-97dc-9ddd71682fc6.png",
+    "旧站文章/技术参考/assets/边距和补白的计算/file-e6238e7b-67fb-4571-8847-89a4f34b2bb4.png",
+    "旧站文章/技术参考/assets/边距和补白的计算/file-c9a6b8bd-4042-40e3-97d4-b7ae7316dcbb.png",
+    "旧站文章/技术参考/assets/边距和补白的计算/file-d9d93292-50b9-4329-bb71-eb0087a4c5a7.png",
+    "旧站文章/技术参考/assets/边距和补白的计算/file-720d73f4-91e0-4978-84f2-f0ff8741aaa0.png",
+    "旧站文章/技术参考/assets/边距和补白的计算/file-379fe6c4-9f91-408f-9e43-54ed0314aefc.png",
+    "旧站文章/技术参考/assets/边距和补白的计算",
+    "旧站文章/技术参考/边距和补白的盒子问题.md",
+    "旧站文章/技术参考/assets/边距和补白的盒子问题/file-61a8aa16-65e0-4c4d-ab28-92fed95a87d3.png",
+    "旧站文章/技术参考/assets/边距和补白的盒子问题",
+    "旧站文章/技术参考/ul和ol的默认样式.md",
+    "旧站文章/技术参考/ul和ol的默认样式（续）.md",
+    "旧站文章/技术参考/assets/ul和ol的默认样式（续）",
+    "旧站文章/技术参考/assets/ul和ol的默认样式",
+    "旧站文章/技术参考/assets",
+    "旧站文章/技术参考/初次学习XML.md",
+    "软件硬件/4个给网站添加暗黑模式的简单方法.md",
+    "旧站文章/技术参考/XML语法.md",
+    "旧站文章/技术参考/XHTML的故事.md",
+    "旧站文章/技术参考/HTML4标签的默认样式列表.md",
+    "旧站文章/技术参考/认识SEO.md",
+    "旧站文章/建站路程/Google的4月1号人肉搜索.md",
+    "旧站文章/建站路程/Google历史上的4月1日玩笑.md",
+    "旧站文章/建站路程/Google寻人搜索.md",
+    "旧站文章/技术参考",
+    "旧站文章/未命名文件夹",
+    "旧站文章/建站路程/assets/Google寻人搜索",
+    "旧站文章/建站路程/究竟我的虚拟主机上有几个网站.md",
+    "旧站文章/建站路程/说说要写什么.md",
+    "旧站文章/建站路程/Google2008年的4月1日玩笑.md",
+    "旧站文章/建站路程/Google的4月1号愚人节（续）.md",
+    "旧站文章/软件兵器/奥博文件管理员-文件管理好帮手.md",
+    "旧站文章/异想天开/奥运会.md",
+    "旧站文章/简单节日/中国母乳喂养日.md",
+    "旧站文章/简单节日/中国学生营养日.md",
+    "旧站文章/软件兵器/实用汉字转拼音软件.md",
     "未命名.canvas"
   ]
 }

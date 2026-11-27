@@ -4,7 +4,7 @@
   "embedFilesOnImport": "ASK_USER",
   "lastActionPastedFilesOnImport": "COPY",
   "lastActionDroppedFilesOnImport": "COPY",
-  "lastEmbedFilesOnImport": "NO",
+  "lastEmbedFilesOnImport": "YES",
   "multipleFilesImportType": "BULLETED",
   "attachmentFolderLocation": "SUBFOLDER",
   "attachmentFolderPath": "assets/${notename}",
