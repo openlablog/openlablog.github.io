@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "language": "zh-CN",
+  "includeFolders": "",
+  "excludeFolders": "",
+  "extensions": "png,jpg,jpeg,gif,bmp,svg,webp,avif",
+  "deleteDestination": "system-trash",
+  "confirmBeforeDelete": true
+}
