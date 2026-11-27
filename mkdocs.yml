@@ -1,6 +1,6 @@
-site_name: OPENLABLOG
+site_name: 简朴工作室
 site_url: https://openlablog.is-a.dev/
-copyright: "&copy; OPENLABLOG"
+copyright: "&copy; 简朴工作室"
 use_directory_urls: false
 
 theme:
