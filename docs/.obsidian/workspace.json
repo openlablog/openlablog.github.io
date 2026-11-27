@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "9833dfd9c0410032",
+        "id": "57347baca3746365",
         "type": "tabs",
         "children": [
           {
-            "id": "bbfbcdf7df7e67b0",
+            "id": "50d24814f801fd07",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -208,6 +208,10 @@
   "active": "794fc37695b7a070",
   "lastOpenFiles": [
     "旧站文章/异想天开/青年节感想.md",
+    "旧站文章/异想天开/assets/青年节感想/ruffle_web_bg.QDRSAAAZ.wasm",
+    "旧站文章/异想天开/assets/青年节感想/ruffle_web-wasm_mvp_bg.UMWKJ7EM.wasm",
+    "旧站文章/异想天开/assets/青年节感想/ruffle.js",
+    "index.md",
     "旧站文章/异想天开/母亲节感想.md",
     "旧站文章/异想天开/assets/青年节感想/5-4-Movement.swf",
     "旧站文章/异想天开/assets/青年节感想",
@@ -232,11 +236,8 @@
     "旧站文章/技术参考/assets/边距和补白的计算",
     "旧站文章/技术参考/边距和补白的盒子问题.md",
     "旧站文章/技术参考/assets/边距和补白的盒子问题/file-61a8aa16-65e0-4c4d-ab28-92fed95a87d3.png",
-    "旧站文章/技术参考/assets/边距和补白的盒子问题",
     "旧站文章/技术参考/ul和ol的默认样式.md",
     "旧站文章/技术参考/ul和ol的默认样式（续）.md",
-    "旧站文章/技术参考/assets/ul和ol的默认样式（续）",
-    "旧站文章/技术参考/assets/ul和ol的默认样式",
     "旧站文章/技术参考/初次学习XML.md",
     "软件硬件/4个给网站添加暗黑模式的简单方法.md",
     "旧站文章/技术参考/XML语法.md",
@@ -251,8 +252,6 @@
     "旧站文章/建站路程/Google2008年的4月1日玩笑.md",
     "旧站文章/建站路程/Google的4月1号愚人节（续）.md",
     "旧站文章/软件兵器/奥博文件管理员-文件管理好帮手.md",
-    "旧站文章/异想天开/奥运会.md",
-    "旧站文章/简单节日/中国母乳喂养日.md",
     "未命名.canvas"
   ]
 }
