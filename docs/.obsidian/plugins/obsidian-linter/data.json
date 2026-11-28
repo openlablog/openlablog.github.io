@@ -831,7 +831,7 @@
   "suppressMessageWhenNoChange": false,
   "enableDiffPreviewView": true,
   "suppressLintAllFilesConfirmationModal": false,
-  "suppressLintAllFilesInFolderConfirmationModal": false,
+  "suppressLintAllFilesInFolderConfirmationModal": true,
   "lintOnFileChange": false,
   "ignoreFilesOutsideVault": false,
   "displayLintOnFileChangeNotice": false,
@@ -839,9 +839,7 @@
   "textAreaSettingsConvertedToListItemSettings": true,
   "defaultArrayStyleMovedToCommonStyles": true,
   "additionalFileExtensions": [],
-  "foldersToIgnore": [
-    "/"
-  ],
+  "foldersToIgnore": [],
   "filesToIgnore": [],
   "linterLocale": "system-default",
   "logLevel": "ERROR",
