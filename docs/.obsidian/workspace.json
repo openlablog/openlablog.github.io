@@ -11,10 +11,24 @@
             "id": "e0dd626e94741a7d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "古今奥运/古今奥运.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "古今奥运"
             }
           }
         ]
@@ -204,8 +218,9 @@
       "nav-weight:Nav Weight: click to disable": false
     }
   },
-  "active": "794fc37695b7a070",
+  "active": "e0dd626e94741a7d",
   "lastOpenFiles": [
+    "古今奥运/古代奥运会/古代奥运项目/古代奥运项目.md",
     "旧站文章/简单节日/全国爱眼日.md",
     "旧站文章/简单节日/国际家庭日.md",
     "旧站文章/简单节日/国际儿童节.md",
@@ -233,7 +248,6 @@
     "古今奥运/现代奥运项目/体操项目/艺术体操.md",
     "古今奥运/现代奥运项目/田径项目/田径项目.md",
     "古今奥运/现代奥运项目/游泳项目/游泳项目.md",
-    "古今奥运/现代奥运项目/羽毛球项目/羽毛球项目.md",
     "现代奥运会",
     "古今奥运/assets/古今奥运/file-24148f67-0bab-4535-a233-bafe492a56aa.png",
     "古今奥运/奥运商机",
